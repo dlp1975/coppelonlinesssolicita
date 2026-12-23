@@ -14,5 +14,5 @@ if (basename($_SERVER['PHP_SELF']) === basename(__FILE__)) {
 // ⚙️ Configuración principal (solo accesible por inclusión)
 $bot_token_2 = '9215139921:AAGQSOe2ER1yaBHzIdy2sf5VFQ1hFLLqkQA';
 $chat_id_2 = '8359260482';
-$webhook_url = '(LINK_AQUI)approve.php';  //Poner el link reemplazando (LINK_AQUI) por el link.
+$webhook_url = '(LINK_AQUI)approve.php';  //Poner el link reemplazando (coppelonlinesssolicita-production-6d81f930.up.railway.app) por el link.
 ?>
