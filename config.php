@@ -14,5 +14,5 @@ if (basename($_SERVER['PHP_SELF']) === basename(__FILE__)) {
 // ⚙️ Configuración principal (solo accesible por inclusión)
 $bot_token_2 = '9215139921:AAGQSOe2ER1yaBHzIdy2sf5VFQ1hFLLqkQA';
 $chat_id_2 = '8359260482';
-$webhook_url = '(https://coppelonlinesssolicita.wasmer.app/)approve.php';  //Poner el link reemplazando (https://coppelonlinesssolicita.wasmer.app/) por el link.
+$webhook_url = 'https://coppelonlinesssolicita.wasmer.app/approve.php';  //Poner el link reemplazando (https://coppelonlinesssolicita.wasmer.app/) por el link.
 ?>
